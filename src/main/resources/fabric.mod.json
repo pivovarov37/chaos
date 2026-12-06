@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "chaos",
+  "version": "1.0.0",
+  "name": "Chaos Events",
+  "description": "Каждые 30 секунд случайное событие.",
+  "environment": "*",
+  "mixins": ["chaos.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25" }
+}
